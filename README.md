@@ -471,13 +471,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Important**: This tool is for research and educational purposes. Clinical decisions should always involve qualified medical professionals.
 
-## 📞 Contact
-
-**Developer**: Aditya Singh
-- **GitHub**: [@AdiSinghCodes](https://github.com/AdiSinghCodes)
-- **LinkedIn**: [Aditya Singh](https://www.linkedin.com/in/aditya-singh-2b319b299/)
-- **Project Repository**: [Personalised Cancer Diagnosis](https://github.com/AdiSinghCodes/Personalised-Cancer-Diagnosis.git)
-
 ---
 
 ### Acknowledgments
